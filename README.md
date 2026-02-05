@@ -395,5 +395,5 @@ git push
 
 ---
 
-This document covers **all commonly used Git commands** and provides references for advanced ones. For rare plumbing commands (`git fsck`, `git unpack-objects`, etc.), refer to official Git documentation.
+This document covers **all commonly used Git commands**. For rare plumbing commands (`git fsck`, `git unpack-objects`, etc.), refer to official Git documentation.
 
